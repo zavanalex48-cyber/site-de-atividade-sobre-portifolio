@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login Administrador</title>
+
+    <link rel="stylesheet" href="loginadmin.css">
+
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <script src="loginadmin.js" defer></script>
+
+</head>
+
+<body>
+
+    <header>
+        <a href="../trabalho portifolio/index.html" class="botao-voltar">
+            <i class="bi bi-arrow-left"></i>
+        </a>
+    </header>
+
+    <main class="conteiner-login">
+
+        <section class="area-formulario">
+
+            <div class="Titulo">
+
+                <p class="subtitulo">PORTFÓLIO • ADMINISTRAÇÃO</p>
+
+                <h1>Área restrita</h1>
+
+                <p>Acesso exclusivo para administradores</p>
+
+            </div>
+
+            <div class="box-login">
+
+                <div class="icone-login">
+                    <i class="bi bi-shield-lock-fill"></i>
+                </div>
+
+                <h2>Login administrativo</h2>
+
+                <form id="form-login">
+
+                    <div class="campo">
+
+                        <label for="usuario">Usuário</label>
+
+                        <div class="campo-input">
+
+                            <i class="bi bi-person"></i>
+
+                            <input
+                                type="text"
+                                id="usuario"
+                                placeholder="Digite seu usuário"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+                    <div class="campo">
+
+                        <label for="senha">Senha</label>
+
+                        <div class="campo-input">
+
+                            <i class="bi bi-lock"></i>
+
+                            <input
+                                type="password"
+                                id="senha"
+                                placeholder="Digite sua senha"
+                                required
+                            >
+
+                            <i class="bi bi-eye" id="mostrar-senha"></i>
+
+                        </div>
+
+                    </div>
+
+                    <button type="submit">
+
+                        Entrar como administrador
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </button>
+
+                </form>
+
+                <div id="mensagem-erro" class="mensagem-erro">
+                    <i class="bi bi-exclamation-circle"></i>
+                    Usuário ou senha incorretos!
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

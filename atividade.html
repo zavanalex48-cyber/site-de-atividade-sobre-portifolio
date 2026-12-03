@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Atividade</title>
+
+    <script src="atividade.js" defer></script>
+
+    <link rel="stylesheet" href="atividade.css">
+
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+    <div class="dados-aluno">
+
+    <i class="bi bi-person-circle"></i>
+
+    <div>
+        <strong id="nome-aluno"></strong>
+        <span id="ra-aluno"></span>
+    </div>
+
+</div>
+
+    <a href="../trabalho portifolio/index.html" class="botao-voltar">
+        <i class="bi bi-arrow-left"></i>
+    </a>
+
+    <main class="conteiner-atividade">
+
+        <header class="cabecalho">
+
+            <p class="subtitulo">PORTFÓLIO • ATV</p>
+
+            <h1>Crie seu <span>design único!</span></h1>
+
+            <p>
+                Responda às questões abaixo com base nas informações
+                fornecidas e nos portfólios apresentados.
+            </p>
+
+            <p class="instrucao">
+                Escreva suas respostas nos campos abaixo.
+            </p>
+
+        </header>
+
+
+<!-- PRIMEIRO PORTFÓLIO -->
+
+<section class="secao-portfolio">
+
+    <div class="titulo-portfolio">
+        <span>PORTFÓLIO 01</span>
+        <h2>Theisges <strong>Dog Daycare</strong></h2>
+        <p>Identidade visual e comunicação de marca</p>
+    </div>
+
+    <div class="carrossel">
+
+        <button class="seta-carrossel anterior" data-target="theisges" aria-label="Anterior">
+            <i class="bi bi-chevron-left"></i>
+        </button>
+
+        <div class="carrossel-trilha" id="theisges">
+
+            <article class="card-portfolio">
+                <img src="../imagem atv/dog/WhatsApp Image 2026-12-03 at 08.54.27.jpeg" alt="Identidade visual Theisges">
+                <div class="card-legenda">
+                    <span>01</span>
+                    <h3>Identidade visual</h3>
+                </div>
+            </article>
+
+            <article class="card-portfolio">
+                <img src="../imagem atv/dog/WhatsApp Image 2026-12-03 at 08.55.23.jpeg" alt="Comunicação visual Theisges">
+                <div class="card-legenda">
+                    <span>02</span>
+                    <h3>Comunicação da marca</h3>
+                </div>
+            </article>
+
+            <article class="card-portfolio">
+                <img src="../imagem atv/dog/WhatsApp Image 2026-12-03 at 08.56.11.jpeg" alt="Materiais gráficos Theisges">
+                <div class="card-legenda">
+                    <span>03</span>
+                    <h3>Materiais gráficos</h3>
+                </div>
+            </article>
+
+        </div>
+
+        <button class="seta-carrossel proximo" data-target="theisges" aria-label="Próximo">
+            <i class="bi bi-chevron-right"></i>
+        </button>
+
+    </div>
+
+    <div class="indicadores" data-indicators="theisges">
+        <span class="ativo"></span>
+        <span></span>
+        <span></span>
+    </div>
+
+</section>
+
+
+<!-- SEGUNDO PORTFÓLIO -->
+
+<section class="secao-portfolio">
+
+    <div class="titulo-portfolio">
+        <span>PORTFÓLIO 02</span>
+        <h2>Campanhas <strong>Bynet</strong></h2>
+        <p>Design publicitário e comunicação digital</p>
+    </div>
+
+    <div class="carrossel">
+
+        <button class="seta-carrossel anterior" data-target="bynet" aria-label="Anterior">
+            <i class="bi bi-chevron-left"></i>
+        </button>
+
+        <div class="carrossel-trilha" id="bynet">
+
+            <article class="card-portfolio">
+                <img src="../imagem atv/bynet/WhatsApp Image 2026-12-03 at 08.58.55.jpeg" alt="Campanha publicitária Bynet">
+                <div class="card-legenda">
+                    <span>01</span>
+                    <h3>Campanha institucional</h3>
+                </div>
+            </article>
+
+            <article class="card-portfolio">
+                <img src="../imagem atv/bynet/WhatsApp Image 2026-12-03 at 08.59.22.jpeg" alt="Campanha de indicação Bynet">
+                <div class="card-legenda">
+                    <span>02</span>
+                    <h3>Campanha de indicação</h3>
+                </div>
+            </article>
+
+            <article class="card-portfolio">
+                <img src="../imagem atv/bynet/WhatsApp Image 2026-12-03 at 08.59.50.jpeg" alt="Campanha promocional Bynet">
+                <div class="card-legenda">
+                    <span>03</span>
+                    <h3>Campanha promocional</h3>
+                </div>
+            </article>
+
+        </div>
+
+        <button class="seta-carrossel proximo" data-target="bynet" aria-label="Próximo">
+            <i class="bi bi-chevron-right"></i>
+        </button>
+
+    </div>
+
+    <div class="indicadores" data-indicators="bynet">
+        <span class="ativo"></span>
+        <span></span>
+        <span></span>
+    </div>
+
+</section>
+
+
+        <form class="formulario-atividade" id="form-atividade">
+
+            <!-- QUESTÃO 01 -->
+
+            <div class="quadro">
+
+                <div class="icone">
+                    <i class="bi bi-palette"></i>
+                </div>
+
+                <h2>01. O que está faltando neste portfólio?</h2>
+
+                <textarea
+                    name="questao1"
+                    placeholder="Escreva sua resposta..."
+                    required
+                ></textarea>
+
+            </div>
+
+            <!-- QUESTÃO 02 -->
+
+            <div class="quadro">
+
+                <div class="icone">
+                    <i class="bi bi-brush"></i>
+                </div>
+
+                <h2>02. As informações estão claras e bem organizadas?</h2>
+
+                <textarea
+                    name="questao2"
+                    placeholder="Escreva sua resposta..."
+                    required
+                ></textarea>
+
+            </div>
+
+            <!-- QUESTÃO 03 -->
+
+            <div class="quadro">
+
+                <div class="icone">
+                    <i class="bi bi-layout-text-window"></i>
+                </div>
+
+                <h2>03. O que você melhoraria no visual?</h2>
+
+                <textarea
+                    name="questao3"
+                    placeholder="Escreva sua resposta..."
+                    required
+                ></textarea>
+
+            </div>
+
+            <!-- QUESTÃO 04 -->
+
+            <div class="quadro">
+
+                <div class="icone">
+                    <i class="bi bi-images"></i>
+                </div>
+
+                <h2>04. O portfólio valoriza as habilidades do profissional?</h2>
+
+                <textarea
+                    name="questao4"
+                    placeholder="Escreva sua resposta..."
+                    required
+                ></textarea>
+
+            </div>
+
+            <!-- QUESTÃO 05 -->
+
+            <div class="quadro">
+
+                <div class="icone">
+                    <i class="bi bi-pen"></i>
+                </div>
+
+                <h2>05. Quais seriam suas três principais sugestões de melhoria?</h2>
+
+                <textarea
+                    name="questao5"
+                    placeholder="Escreva suas três sugestões..."
+                    required
+                ></textarea>
+
+            </div>
+
+            <button type="submit">
+                Enviar Respostas
+                <i class="bi bi-arrow-right"></i>
+            </button>
+
+        </form>
+
+        <footer>
+            <p>© 2026 • Portfólio ATV</p>
+        </footer>
+
+    </main>
+
+
+<!-- VISUALIZADOR DE IMAGENS -->
+
+<div class="visualizador" id="visualizador">
+
+    <!-- FECHAR -->
+
+    <button class="fechar-visualizador" id="fechar-visualizador">
+        <i class="bi bi-x-lg"></i>
+    </button>
+
+    <!-- IMAGEM ANTERIOR -->
+
+    <button class="navegar-imagem anterior" id="imagem-anterior">
+        <i class="bi bi-chevron-left"></i>
+    </button>
+
+    <!-- IMAGEM AMPLIADA -->
+
+    <img
+        src=""
+        alt="Imagem ampliada"
+        id="imagem-ampliada"
+    >
+
+    <!-- PRÓXIMA IMAGEM -->
+
+    <button class="navegar-imagem proxima" id="imagem-proxima">
+        <i class="bi bi-chevron-right"></i>
+    </button>
+
+    <!-- CONTADOR -->
+
+    <div class="contador-imagens" id="contador-imagens">
+        1 / 3
+    </div>
+
+</div>
+
+
+</body>
+</html>

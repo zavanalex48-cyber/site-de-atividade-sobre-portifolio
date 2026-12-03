@@ -1,0 +1,146 @@
+    
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Painel Administrativo</title>
+
+    <link rel="stylesheet" href="painel administrador.css">
+
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <script src="painel administrador.js" defer></script>
+
+</head>
+
+<body>
+
+    <main class="container-painel">
+
+        <!-- CABEÇALHO -->
+
+        <header class="cabecalho">
+
+            <div>
+                <p class="subtitulo">PORTFÓLIO • ADMINISTRAÇÃO</p>
+
+                <h1>Painel administrativo</h1>
+
+                <p class="descricao">
+                    Gerencie e acompanhe as atividades dos alunos.
+                </p>
+            </div>
+
+           <button type="button" class="botao-sair" id="sair">
+    <i class="bi bi-box-arrow-right"></i>
+    Sair
+            </button>
+
+        </header>
+
+
+        <!-- RESUMO -->
+
+        <section class="resumo">
+
+            <div class="card-resumo">
+
+                <div class="resumo-icone">
+                    <i class="bi bi-people-fill"></i>
+                </div>
+
+                <div>
+                    <p>Alunos cadastrados</p>
+                    <h2 id="total-alunos">0</h2>
+                </div>
+
+            </div>
+
+
+            <div class="card-resumo">
+
+                <div class="resumo-icone">
+                    <i class="bi bi-file-earmark-check-fill"></i>
+                </div>
+
+                <div>
+                    <p>Atividades enviadas</p>
+                    <h2 id="total-atividades">0</h2>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TABELA -->
+
+        <section class="area-tabela">
+
+            <div class="titulo-tabela">
+
+                <div>
+                    <h2>Relatórios dos alunos</h2>
+
+                    <p>
+                        Consulte os dados e as respostas enviadas.
+                    </p>
+                </div>
+
+                <button id="atualizar" class="botao-atualizar">
+
+                    <i class="bi bi-arrow-clockwise"></i>
+
+                    Atualizar
+
+                </button>
+
+            </div>
+
+
+            <div class="tabela-scroll">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Aluno</th>
+                            <th>RA</th>
+                            <th>Questão 01</th>
+                            <th>Questão 02</th>
+                            <th>Questão 03</th>
+                            <th>Questão 04</th>
+                            <th>Questão 05</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="corpo-tabela">
+
+                        <tr>
+                            <td colspan="7">
+                                Carregando relatórios...
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p id="mensagem-status"></p>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
+
